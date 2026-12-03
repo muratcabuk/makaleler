@@ -1,5 +1,5 @@
 ### Monokle Desktop ile Kustomize ve Helm ile Çalışma
-[Bir önceki](readme.md) yazımızda Monokle Desktop hakkında  alttaki başlıklara değinmiştik.
+[Bir önceki](PrivateGithub/Notes/README.md) yazımızda Monokle Desktop hakkında  alttaki başlıklara değinmiştik.
 - Monokle Desktop nedir, ne işe yarar?
 - Monokle ile Proje yönetimi,
 - Cluster yönetimi,
